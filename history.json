@@ -1,5 +1,6 @@
 {
   "seen": [
+    "3acfb04aa180025d",
     "f0861ba5535fdf96",
     "824bc9be5bc9cc19",
     "5ed161b78d38a172",
@@ -120,6 +121,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-11-29",
+      "id": "3acfb04aa180025d",
+      "sourceUrl": "https://plato.stanford.edu/entries/schutz/"
+    },
     {
       "date": "2026-11-28",
       "id": "f0861ba5535fdf96",

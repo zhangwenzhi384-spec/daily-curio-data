@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T00:01:10.057Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T22:28:50.957Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "f0861ba5535fdf96",
+    "id": "3acfb04aa180025d",
     "topic": "philosophy",
-    "title": "Carl Stumpf",
-    "summary": "[Revised entry by Denis Fisette on November 27, 2026. Changes to: Main text, Bibliography] The name Carl Friedrich Stumpf (1848 - 1936) is historically associated with one of the most important philosophical trends in the early twentieth century, phenomenology. Stumpf supervised Husserl's habilitation thesis in Halle in 1887 and the latter's seminal work on…",
+    "title": "Alfred Schutz",
+    "summary": "[Revised entry by Michael Barber on November 28, 2026. Changes to: Main text, Bibliography] Alfred Schutz (b. 1899, d. 1959), more than any other phenomenologist, attempted to relate the thought of Edmund Husserl to the social world and the social sciences. His 1932 Der Sinnhafte Aufbau der sozialen Welt supplied philosophical foundations for Max Weber's…",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/stumpf/",
-    "publishedAt": "2026-11-28T06:16:55.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/schutz/",
+    "publishedAt": "2026-11-28T09:18:49.000Z"
   },
   "digest": [
     {
-      "id": "6f095f30744dc988",
+      "id": "37dbadf5bf452e08",
       "topic": "economy",
-      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.35 万亿美元",
-      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球人口的最新记录：2025 年 82.15 亿人",
+      "summary": "这是世界银行全球指标（代码 SP.POP.TOTL）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
       "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
@@ -41,13 +41,13 @@
       "publishedAt": ""
     },
     {
-      "id": "f0861ba5535fdf96",
+      "id": "3acfb04aa180025d",
       "topic": "philosophy",
-      "title": "Carl Stumpf",
-      "summary": "[Revised entry by Denis Fisette on November 27, 2026. Changes to: Main text, Bibliography] The name Carl Friedrich Stumpf (1848 - 1936) is historically associated with one of the most important philosophical trends in the early twentieth century, phenomenology. Stumpf supervised Husserl's habilitation thesis in Halle in 1887 and the latter's seminal work on…",
+      "title": "Alfred Schutz",
+      "summary": "[Revised entry by Michael Barber on November 28, 2026. Changes to: Main text, Bibliography] Alfred Schutz (b. 1899, d. 1959), more than any other phenomenologist, attempted to relate the thought of Edmund Husserl to the social world and the social sciences. His 1932 Der Sinnhafte Aufbau der sozialen Welt supplied philosophical foundations for Max Weber's…",
       "sourceName": "Stanford Encyclopedia of Philosophy",
-      "sourceUrl": "https://plato.stanford.edu/entries/stumpf/",
-      "publishedAt": "2026-11-28T06:16:55.000Z"
+      "sourceUrl": "https://plato.stanford.edu/entries/schutz/",
+      "publishedAt": "2026-11-28T09:18:49.000Z"
     },
     {
       "id": "9b9decc1d5f11214",
@@ -63,7 +63,6 @@
     "nist",
     "sep",
     "world-bank",
-    "pubmed",
-    "nasa-apod"
+    "pubmed"
   ]
 }
