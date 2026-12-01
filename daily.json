@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-29T22:39:24.805Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T06:47:47.355Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "33caa110fd1add4a",
-    "topic": "biology",
-    "title": "Bio-orthogonally functionalized biomimetic nanoreactors suppress lung cancer stem-like cells by triggering a self-amplifying endoplasmic reticulum-mitochondria stress loop.",
-    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
-    "sourceName": "NIH · PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43008592/",
-    "publishedAt": ""
+    "id": "8f4443c8ce6e5ce8",
+    "topic": "philosophy",
+    "title": "Folk Psychology as Mental Simulation",
+    "summary": "[Revised entry by Luca Barlassina, Shannon Spaulding, and Robert M. Gordon on November 27, 2026. Changes to: Main text, Bibliography, image.png, notes.html] Folk psychology is the capacity to understand and interact with other agents. Until recently, it was commonly held in both philosophy and cognitive science that folk psychology is mainly underwritten by…",
+    "sourceName": "Stanford Encyclopedia of Philosophy",
+    "sourceUrl": "https://plato.stanford.edu/entries/folkpsych-simulation/",
+    "publishedAt": "2026-11-28T05:55:42.000Z"
   },
   "digest": [
     {
@@ -62,8 +62,6 @@
   "sourcesOnline": [
     "nist",
     "sep",
-    "world-bank",
-    "pubmed",
-    "nasa-apod"
+    "pubmed"
   ]
 }
