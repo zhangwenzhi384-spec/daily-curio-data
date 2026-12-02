@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T06:47:47.355Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T13:50:11.370Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "8f4443c8ce6e5ce8",
+    "id": "9301f67150acb831",
     "topic": "philosophy",
-    "title": "Folk Psychology as Mental Simulation",
-    "summary": "[Revised entry by Luca Barlassina, Shannon Spaulding, and Robert M. Gordon on November 27, 2026. Changes to: Main text, Bibliography, image.png, notes.html] Folk psychology is the capacity to understand and interact with other agents. Until recently, it was commonly held in both philosophy and cognitive science that folk psychology is mainly underwritten by…",
+    "title": "A Priorism in Moral Epistemology",
+    "summary": "[New Entry by Elijah Chudnoff on November 26, 2026.] [Editor's Note: The following new entry by Elijah Chudnoff replaces the former entry on this topic by the previous authors.]...",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/folkpsych-simulation/",
-    "publishedAt": "2026-11-28T05:55:42.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
+    "publishedAt": "2026-11-27T06:36:05.000Z"
   },
   "digest": [
     {
-      "id": "b9ed39b8df84cdc8",
+      "id": "c4a14ef28eba6e28",
       "topic": "economy",
-      "title": "全球互联网使用率的最新记录：2025 年 73.6%",
-      "summary": "这是世界银行全球指标（代码 IT.NET.USER.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
+      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
-      "publishedAt": "2025-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+      "publishedAt": "2024-12-31T00:00:00.000Z"
     },
     {
       "id": "536fb2fb51d1c08a",
@@ -62,6 +62,7 @@
   "sourcesOnline": [
     "nist",
     "sep",
+    "world-bank",
     "pubmed"
   ]
 }

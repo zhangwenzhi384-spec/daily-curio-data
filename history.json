@@ -1,5 +1,6 @@
 {
   "seen": [
+    "9301f67150acb831",
     "8f4443c8ce6e5ce8",
     "33caa110fd1add4a",
     "3acfb04aa180025d",
@@ -123,6 +124,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-02",
+      "id": "9301f67150acb831",
+      "sourceUrl": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/"
+    },
     {
       "date": "2026-12-01",
       "id": "8f4443c8ce6e5ce8",
