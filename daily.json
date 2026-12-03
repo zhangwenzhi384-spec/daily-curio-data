@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T13:50:11.370Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T18:07:20.945Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "9301f67150acb831",
-    "topic": "philosophy",
-    "title": "A Priorism in Moral Epistemology",
-    "summary": "[New Entry by Elijah Chudnoff on November 26, 2026.] [Editor's Note: The following new entry by Elijah Chudnoff replaces the former entry on this topic by the previous authors.]...",
-    "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
-    "publishedAt": "2026-11-27T06:36:05.000Z"
+    "id": "d647c525f4f67c51",
+    "topic": "technology",
+    "title": "NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones",
+    "summary": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wide range of similar materials.",
+    "sourceName": "NIST",
+    "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger",
+    "publishedAt": "2026-12-02T12:00:00.000Z"
   },
   "digest": [
     {
-      "id": "c4a14ef28eba6e28",
+      "id": "37dbadf5bf452e08",
       "topic": "economy",
-      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
-      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球人口的最新记录：2025 年 82.15 亿人",
+      "summary": "这是世界银行全球指标（代码 SP.POP.TOTL）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
-      "publishedAt": "2024-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
-      "id": "536fb2fb51d1c08a",
+      "id": "d647c525f4f67c51",
       "topic": "technology",
-      "title": "NIST Project Aims to Accelerate Mobile Driver’s License Adoption",
-      "summary": "Mobile driver’s licenses could help U.S. citizens do business more securely, but there are few ways to use them — an issue the project is designed to help address.",
+      "title": "NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones",
+      "summary": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wide range of similar materials.",
       "sourceName": "NIST",
-      "sourceUrl": "https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption",
-      "publishedAt": "2026-11-19T12:00:00.000Z"
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger",
+      "publishedAt": "2026-12-02T12:00:00.000Z"
     },
     {
       "id": "b7a3e768e7ea1e41",

@@ -1,5 +1,6 @@
 {
   "seen": [
+    "d647c525f4f67c51",
     "9301f67150acb831",
     "8f4443c8ce6e5ce8",
     "33caa110fd1add4a",
@@ -124,6 +125,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-04",
+      "id": "d647c525f4f67c51",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger"
+    },
     {
       "date": "2026-12-02",
       "id": "9301f67150acb831",
