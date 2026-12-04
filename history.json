@@ -1,5 +1,6 @@
 {
   "seen": [
+    "b8b9263016afb01b",
     "d647c525f4f67c51",
     "9301f67150acb831",
     "8f4443c8ce6e5ce8",
@@ -125,6 +126,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-05",
+      "id": "b8b9263016afb01b",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42994318/"
+    },
     {
       "date": "2026-12-04",
       "id": "d647c525f4f67c51",
