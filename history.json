@@ -1,5 +1,6 @@
 {
   "seen": [
+    "79b97611bbd1ae7b",
     "b8b9263016afb01b",
     "d647c525f4f67c51",
     "9301f67150acb831",
@@ -126,6 +127,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-06",
+      "id": "79b97611bbd1ae7b",
+      "sourceUrl": "https://plato.stanford.edu/entries/art-ethical-value/"
+    },
     {
       "date": "2026-12-05",
       "id": "b8b9263016afb01b",

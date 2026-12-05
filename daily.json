@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-04T23:13:07.688Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T22:41:18.123Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "b8b9263016afb01b",
-    "topic": "biology",
-    "title": "Spherical Ag(2)O nanoparticles with laccase-mimicking activity: a smartphone-assisted and label-free colorimetric aptasensor for Pseudomonas aeruginosa detection in drinking water.",
-    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
-    "sourceName": "NIH · PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42994318/",
-    "publishedAt": ""
+    "id": "79b97611bbd1ae7b",
+    "topic": "philosophy",
+    "title": "Art and Ethical Value",
+    "summary": "[New Entry by A. W. Eaton and Nils-Hennes Stear on December 5, 2026.] In a 1926 lecture on art, W.E.B. DuBois asked: \"What has Beauty to do with Truth and Goodness?\" He answered that \"in the world in which I work they are for me unseparated and inseparable.\" (DuBois 1926, 292) This thought is echoed over half a century later by Marcia Eaton who, also…",
+    "sourceName": "Stanford Encyclopedia of Philosophy",
+    "sourceUrl": "https://plato.stanford.edu/entries/art-ethical-value/",
+    "publishedAt": "2026-12-06T00:35:38.000Z"
   },
   "digest": [
     {
@@ -41,13 +41,13 @@
       "publishedAt": ""
     },
     {
-      "id": "cead19a09eef2bc5",
+      "id": "79b97611bbd1ae7b",
       "topic": "philosophy",
-      "title": "Naturalism in Epistemology",
-      "summary": "[Revised entry by Patrick Rysiew on December 4, 2026. Changes to: Main text, Bibliography, notes.html] Naturalism in epistemology, as elsewhere, has a long history. But it is only relatively recently that it has gone by just that name and received so much focused attention. As in other areas of philosophy, questions concerning naturalism's merits are…",
+      "title": "Art and Ethical Value",
+      "summary": "[New Entry by A. W. Eaton and Nils-Hennes Stear on December 5, 2026.] In a 1926 lecture on art, W.E.B. DuBois asked: \"What has Beauty to do with Truth and Goodness?\" He answered that \"in the world in which I work they are for me unseparated and inseparable.\" (DuBois 1926, 292) This thought is echoed over half a century later by Marcia Eaton who, also…",
       "sourceName": "Stanford Encyclopedia of Philosophy",
-      "sourceUrl": "https://plato.stanford.edu/entries/epistemology-naturalized/",
-      "publishedAt": "2026-12-05T03:39:52.000Z"
+      "sourceUrl": "https://plato.stanford.edu/entries/art-ethical-value/",
+      "publishedAt": "2026-12-06T00:35:38.000Z"
     },
     {
       "id": "80d8fc40e08a7d5b",
@@ -62,7 +62,6 @@
   "sourcesOnline": [
     "nist",
     "sep",
-    "world-bank",
     "pubmed"
   ]
 }
