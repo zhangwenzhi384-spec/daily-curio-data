@@ -1,5 +1,6 @@
 {
   "seen": [
+    "cead19a09eef2bc5",
     "79b97611bbd1ae7b",
     "b8b9263016afb01b",
     "d647c525f4f67c51",
@@ -127,6 +128,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-07",
+      "id": "cead19a09eef2bc5",
+      "sourceUrl": "https://plato.stanford.edu/entries/epistemology-naturalized/"
+    },
     {
       "date": "2026-12-06",
       "id": "79b97611bbd1ae7b",

@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-05T22:41:18.123Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T22:45:39.267Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "79b97611bbd1ae7b",
+    "id": "cead19a09eef2bc5",
     "topic": "philosophy",
-    "title": "Art and Ethical Value",
-    "summary": "[New Entry by A. W. Eaton and Nils-Hennes Stear on December 5, 2026.] In a 1926 lecture on art, W.E.B. DuBois asked: \"What has Beauty to do with Truth and Goodness?\" He answered that \"in the world in which I work they are for me unseparated and inseparable.\" (DuBois 1926, 292) This thought is echoed over half a century later by Marcia Eaton who, also…",
+    "title": "Naturalism in Epistemology",
+    "summary": "[Revised entry by Patrick Rysiew on December 4, 2026. Changes to: Main text, Bibliography, notes.html] Naturalism in epistemology, as elsewhere, has a long history. But it is only relatively recently that it has gone by just that name and received so much focused attention. As in other areas of philosophy, questions concerning naturalism's merits are…",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/art-ethical-value/",
-    "publishedAt": "2026-12-06T00:35:38.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/epistemology-naturalized/",
+    "publishedAt": "2026-12-05T03:39:52.000Z"
   },
   "digest": [
     {
-      "id": "b9ed39b8df84cdc8",
+      "id": "c4a14ef28eba6e28",
       "topic": "economy",
-      "title": "全球互联网使用率的最新记录：2025 年 73.6%",
-      "summary": "这是世界银行全球指标（代码 IT.NET.USER.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
+      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
-      "publishedAt": "2025-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+      "publishedAt": "2024-12-31T00:00:00.000Z"
     },
     {
       "id": "d647c525f4f67c51",
@@ -62,6 +62,7 @@
   "sourcesOnline": [
     "nist",
     "sep",
+    "world-bank",
     "pubmed"
   ]
 }
