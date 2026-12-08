@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-06T22:45:39.267Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T04:59:17.410Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "cead19a09eef2bc5",
+    "id": "b444b0ad9a561151",
     "topic": "philosophy",
-    "title": "Naturalism in Epistemology",
-    "summary": "[Revised entry by Patrick Rysiew on December 4, 2026. Changes to: Main text, Bibliography, notes.html] Naturalism in epistemology, as elsewhere, has a long history. But it is only relatively recently that it has gone by just that name and received so much focused attention. As in other areas of philosophy, questions concerning naturalism's merits are…",
+    "title": "Logic and Language in Early Chinese Philosophy",
+    "summary": "[Revised entry by Marshall D. Willman on December 7, 2026. Changes to: Main text, Bibliography] While growing attention has been paid in recent years to the logical insights and contributions of philosophers of other major traditions of early China, particularly those of the School of Names, scholarship on early Chinese views on logic and language still…",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/epistemology-naturalized/",
-    "publishedAt": "2026-12-05T03:39:52.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/chinese-logic-language/",
+    "publishedAt": "2026-12-08T02:10:37.000Z"
   },
   "digest": [
     {
-      "id": "c4a14ef28eba6e28",
+      "id": "6f095f30744dc988",
       "topic": "economy",
-      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
-      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.35 万亿美元",
+      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
-      "publishedAt": "2024-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
       "id": "d647c525f4f67c51",
@@ -41,13 +41,13 @@
       "publishedAt": ""
     },
     {
-      "id": "79b97611bbd1ae7b",
+      "id": "b444b0ad9a561151",
       "topic": "philosophy",
-      "title": "Art and Ethical Value",
-      "summary": "[New Entry by A. W. Eaton and Nils-Hennes Stear on December 5, 2026.] In a 1926 lecture on art, W.E.B. DuBois asked: \"What has Beauty to do with Truth and Goodness?\" He answered that \"in the world in which I work they are for me unseparated and inseparable.\" (DuBois 1926, 292) This thought is echoed over half a century later by Marcia Eaton who, also…",
+      "title": "Logic and Language in Early Chinese Philosophy",
+      "summary": "[Revised entry by Marshall D. Willman on December 7, 2026. Changes to: Main text, Bibliography] While growing attention has been paid in recent years to the logical insights and contributions of philosophers of other major traditions of early China, particularly those of the School of Names, scholarship on early Chinese views on logic and language still…",
       "sourceName": "Stanford Encyclopedia of Philosophy",
-      "sourceUrl": "https://plato.stanford.edu/entries/art-ethical-value/",
-      "publishedAt": "2026-12-06T00:35:38.000Z"
+      "sourceUrl": "https://plato.stanford.edu/entries/chinese-logic-language/",
+      "publishedAt": "2026-12-08T02:10:37.000Z"
     },
     {
       "id": "80d8fc40e08a7d5b",
