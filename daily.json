@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T04:59:17.410Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T01:49:43.267Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "b444b0ad9a561151",
-    "topic": "philosophy",
-    "title": "Logic and Language in Early Chinese Philosophy",
-    "summary": "[Revised entry by Marshall D. Willman on December 7, 2026. Changes to: Main text, Bibliography] While growing attention has been paid in recent years to the logical insights and contributions of philosophers of other major traditions of early China, particularly those of the School of Names, scholarship on early Chinese views on logic and language still…",
-    "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/chinese-logic-language/",
-    "publishedAt": "2026-12-08T02:10:37.000Z"
+    "id": "9edf61f07a5e516a",
+    "topic": "technology",
+    "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+    "summary": "The finalized update to the NIST Privacy Framework will support organizations’ use of the framework alongside NIST’s Cybersecurity Framework.",
+    "sourceName": "NIST",
+    "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+    "publishedAt": "2026-12-08T12:00:00.000Z"
   },
   "digest": [
     {
-      "id": "6f095f30744dc988",
+      "id": "37dbadf5bf452e08",
       "topic": "economy",
-      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.35 万亿美元",
-      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球人口的最新记录：2025 年 82.15 亿人",
+      "summary": "这是世界银行全球指标（代码 SP.POP.TOTL）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
       "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
-      "id": "d647c525f4f67c51",
+      "id": "9edf61f07a5e516a",
       "topic": "technology",
-      "title": "NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones",
-      "summary": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wide range of similar materials.",
+      "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+      "summary": "The finalized update to the NIST Privacy Framework will support organizations’ use of the framework alongside NIST’s Cybersecurity Framework.",
       "sourceName": "NIST",
-      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger",
-      "publishedAt": "2026-12-02T12:00:00.000Z"
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+      "publishedAt": "2026-12-08T12:00:00.000Z"
     },
     {
       "id": "b7a3e768e7ea1e41",

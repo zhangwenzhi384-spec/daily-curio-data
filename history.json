@@ -1,5 +1,6 @@
 {
   "seen": [
+    "9edf61f07a5e516a",
     "b444b0ad9a561151",
     "cead19a09eef2bc5",
     "79b97611bbd1ae7b",
@@ -129,6 +130,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-09",
+      "id": "9edf61f07a5e516a",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"
+    },
     {
       "date": "2026-12-08",
       "id": "b444b0ad9a561151",
