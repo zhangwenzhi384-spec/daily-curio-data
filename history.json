@@ -1,5 +1,6 @@
 {
   "seen": [
+    "2fae885c59aebfa5",
     "f752220f5f220465",
     "9edf61f07a5e516a",
     "b444b0ad9a561151",
@@ -131,6 +132,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-11",
+      "id": "2fae885c59aebfa5",
+      "sourceUrl": "https://plato.stanford.edu/entries/neo-kantianism/"
+    },
     {
       "date": "2026-12-10",
       "id": "f752220f5f220465",

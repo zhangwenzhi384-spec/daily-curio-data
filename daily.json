@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T06:14:08.119Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T08:03:06.002Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "f752220f5f220465",
-    "topic": "biology",
-    "title": "Effects of low-temperature storage history on survival and heat tolerance of Campylobacter jejuni in poultry products.",
-    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
-    "sourceName": "NIH · PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149123/",
-    "publishedAt": ""
+    "id": "2fae885c59aebfa5",
+    "topic": "philosophy",
+    "title": "Neo-Kantianism",
+    "summary": "[Revised entry by Jeremy Heis on December 11, 2026. Changes to: Main text, Bibliography, mathematics.html, precursors.html] Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War. This movement drew inspiration from a diverse cast of philosophers - principally, Kuno Fischer (Fischer 1860), Hermann von…",
+    "sourceName": "Stanford Encyclopedia of Philosophy",
+    "sourceUrl": "https://plato.stanford.edu/entries/neo-kantianism/",
+    "publishedAt": "2026-12-11T11:48:58.000Z"
   },
   "digest": [
     {
@@ -41,13 +41,13 @@
       "publishedAt": ""
     },
     {
-      "id": "64ff8c7ef0bfbfc0",
+      "id": "2fae885c59aebfa5",
       "topic": "philosophy",
-      "title": "Pseudo-Scotus",
-      "summary": "[New Entry by Boaz Faraday Schuman on December 10, 2026.] Though we don't know who he was, Pseudo-Scotus stands out as one of the most original logicians of the later Middle Ages. In the Modern Era, he has drawn interest and praise from generations of scholars and logicians: Benson Mates calls him one of the \"principal logicians of the fourteenth century\",…",
+      "title": "Neo-Kantianism",
+      "summary": "[Revised entry by Jeremy Heis on December 11, 2026. Changes to: Main text, Bibliography, mathematics.html, precursors.html] Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War. This movement drew inspiration from a diverse cast of philosophers - principally, Kuno Fischer (Fischer 1860), Hermann von…",
       "sourceName": "Stanford Encyclopedia of Philosophy",
-      "sourceUrl": "https://plato.stanford.edu/entries/pseudo-scotus/",
-      "publishedAt": "2026-12-10T11:04:29.000Z"
+      "sourceUrl": "https://plato.stanford.edu/entries/neo-kantianism/",
+      "publishedAt": "2026-12-11T11:48:58.000Z"
     },
     {
       "id": "80d8fc40e08a7d5b",
@@ -62,7 +62,6 @@
   "sourcesOnline": [
     "nist",
     "sep",
-    "world-bank",
     "pubmed"
   ]
 }
