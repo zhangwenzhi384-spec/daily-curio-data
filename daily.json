@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T08:03:06.002Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:11:19.021Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "2fae885c59aebfa5",
+    "id": "54f7daa2dd58fb02",
     "topic": "philosophy",
-    "title": "Neo-Kantianism",
-    "summary": "[Revised entry by Jeremy Heis on December 11, 2026. Changes to: Main text, Bibliography, mathematics.html, precursors.html] Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War. This movement drew inspiration from a diverse cast of philosophers - principally, Kuno Fischer (Fischer 1860), Hermann von…",
+    "title": "Legal Probabilism",
+    "summary": "[Revised entry by Rafal Urbaniak and Marcello Di Bello on December 10, 2026. Changes to: Main text, Bibliography, figdesc.html] Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings. While the expression \"legal probabilism\"…",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/neo-kantianism/",
-    "publishedAt": "2026-12-11T11:48:58.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/legal-probabilism/",
+    "publishedAt": "2026-12-11T01:47:51.000Z"
   },
   "digest": [
     {
-      "id": "b9ed39b8df84cdc8",
+      "id": "c4a14ef28eba6e28",
       "topic": "economy",
-      "title": "全球互联网使用率的最新记录：2025 年 73.6%",
-      "summary": "这是世界银行全球指标（代码 IT.NET.USER.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
+      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
-      "publishedAt": "2025-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+      "publishedAt": "2024-12-31T00:00:00.000Z"
     },
     {
       "id": "847cf2d070d87f58",
@@ -62,6 +62,7 @@
   "sourcesOnline": [
     "nist",
     "sep",
+    "world-bank",
     "pubmed"
   ]
 }
