@@ -1,5 +1,6 @@
 {
   "seen": [
+    "5b1dba2d6a2fccc5",
     "54f7daa2dd58fb02",
     "2fae885c59aebfa5",
     "f752220f5f220465",
@@ -133,6 +134,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-13",
+      "id": "5b1dba2d6a2fccc5",
+      "sourceUrl": "https://plato.stanford.edu/entries/content-teleological/"
+    },
     {
       "date": "2026-12-12",
       "id": "54f7daa2dd58fb02",

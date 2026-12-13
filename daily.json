@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T08:11:19.021Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:23:32.859Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "54f7daa2dd58fb02",
+    "id": "5b1dba2d6a2fccc5",
     "topic": "philosophy",
-    "title": "Legal Probabilism",
-    "summary": "[Revised entry by Rafal Urbaniak and Marcello Di Bello on December 10, 2026. Changes to: Main text, Bibliography, figdesc.html] Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings. While the expression \"legal probabilism\"…",
+    "title": "Teleological Theories of Mental Content",
+    "summary": "[Revised entry by Peter Schulte and Karen Neander on December 10, 2026. Changes to: Main text, Bibliography, notes.html] Consider, for example, the thought that blossoms are forming. On a representational theory of thought, this involves a representation of blossoms forming. A theory of mental content aims to tell us, among other things, why this…",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/legal-probabilism/",
-    "publishedAt": "2026-12-11T01:47:51.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/content-teleological/",
+    "publishedAt": "2026-12-11T01:18:12.000Z"
   },
   "digest": [
     {
-      "id": "c4a14ef28eba6e28",
+      "id": "6f095f30744dc988",
       "topic": "economy",
-      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
-      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.35 万亿美元",
+      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
-      "publishedAt": "2024-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
       "id": "847cf2d070d87f58",
