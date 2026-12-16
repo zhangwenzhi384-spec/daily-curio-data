@@ -1,5 +1,6 @@
 {
   "seen": [
+    "c8413ff6e0295710",
     "1e530ca64e4fa5d3",
     "d781d68a64650015",
     "847cf2d070d87f58",
@@ -137,6 +138,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-17",
+      "id": "c8413ff6e0295710",
+      "sourceUrl": "https://plato.stanford.edu/entries/teleological-arguments/"
+    },
     {
       "date": "2026-12-16",
       "id": "1e530ca64e4fa5d3",
