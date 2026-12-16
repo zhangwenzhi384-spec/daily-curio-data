@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T12:38:19.047Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T07:41:12.382Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "d781d68a64650015",
-    "topic": "biology",
-    "title": "Immunohistochemical and in silico network analysis of ACSL4 and HMGB1 expression in ovarian endometriosis: an observational study.",
-    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
-    "sourceName": "NIH · PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165265/",
-    "publishedAt": ""
+    "id": "1e530ca64e4fa5d3",
+    "topic": "philosophy",
+    "title": "Existentialism",
+    "summary": "[Revised entry by Kevin Aho on December 15, 2026. Changes to: Main text, Bibliography, notes.html] As an intellectual movement that exploded on the scene in mid-twentieth-century France, \"existentialism\" is often viewed as a historically situated event that emerged against the backdrop of the Second World War, the Nazi death camps, and the atomic bombings…",
+    "sourceName": "Stanford Encyclopedia of Philosophy",
+    "sourceUrl": "https://plato.stanford.edu/entries/existentialism/",
+    "publishedAt": "2026-12-16T03:58:06.000Z"
   },
   "digest": [
     {
@@ -41,13 +41,13 @@
       "publishedAt": ""
     },
     {
-      "id": "a4c61e4cbbdaa37a",
+      "id": "1e530ca64e4fa5d3",
       "topic": "philosophy",
-      "title": "Model Theory",
-      "summary": "[Revised entry by Wilfrid Hodges and H. Dugald Macpherson on December 14, 2026. Changes to: Main text, Bibliography] Model theory began with the study of formal languages and their interpretations, and of the kinds of classification that a particular formal language can make. Mainstream model theory is now a sophisticated branch of mathematics (see the…",
+      "title": "Existentialism",
+      "summary": "[Revised entry by Kevin Aho on December 15, 2026. Changes to: Main text, Bibliography, notes.html] As an intellectual movement that exploded on the scene in mid-twentieth-century France, \"existentialism\" is often viewed as a historically situated event that emerged against the backdrop of the Second World War, the Nazi death camps, and the atomic bombings…",
       "sourceName": "Stanford Encyclopedia of Philosophy",
-      "sourceUrl": "https://plato.stanford.edu/entries/model-theory/",
-      "publishedAt": "2026-12-15T01:43:21.000Z"
+      "sourceUrl": "https://plato.stanford.edu/entries/existentialism/",
+      "publishedAt": "2026-12-16T03:58:06.000Z"
     },
     {
       "id": "80d8fc40e08a7d5b",
@@ -62,7 +62,6 @@
   "sourcesOnline": [
     "nist",
     "sep",
-    "world-bank",
     "pubmed"
   ]
 }

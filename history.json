@@ -1,5 +1,6 @@
 {
   "seen": [
+    "1e530ca64e4fa5d3",
     "d781d68a64650015",
     "847cf2d070d87f58",
     "5b1dba2d6a2fccc5",
@@ -136,6 +137,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-16",
+      "id": "1e530ca64e4fa5d3",
+      "sourceUrl": "https://plato.stanford.edu/entries/existentialism/"
+    },
     {
       "date": "2026-12-15",
       "id": "d781d68a64650015",
