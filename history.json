@@ -1,5 +1,6 @@
 {
   "seen": [
+    "5c9930f4f6fe5dfa",
     "c8413ff6e0295710",
     "1e530ca64e4fa5d3",
     "d781d68a64650015",
@@ -138,6 +139,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-18",
+      "id": "5c9930f4f6fe5dfa",
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+    },
     {
       "date": "2026-12-17",
       "id": "c8413ff6e0295710",

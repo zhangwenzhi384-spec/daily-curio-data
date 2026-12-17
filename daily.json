@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-16T23:01:11.430Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T20:32:18.355Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "c8413ff6e0295710",
-    "topic": "philosophy",
-    "title": "Teleological Arguments for God’s Existence",
-    "summary": "[Revised entry by Del Ratzsch and Jeffrey Koperski on December 16, 2026. Changes to: Main text, Bibliography] Some phenomena within nature exhibit such exquisiteness of structure, function or interconnectedness that many people have found it natural to see a deliberative and directive mind behind those phenomena. The mind in question is typically taken to…",
-    "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/teleological-arguments/",
-    "publishedAt": "2026-12-17T05:24:21.000Z"
+    "id": "5c9930f4f6fe5dfa",
+    "topic": "economy",
+    "title": "全球 GDP（现价美元）的最新记录：2025 年 118.62 万亿美元",
+    "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+    "sourceName": "World Bank Open Data",
+    "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+    "publishedAt": "2025-12-31T00:00:00.000Z"
   },
   "digest": [
     {
-      "id": "88191d380fdef30f",
+      "id": "5c9930f4f6fe5dfa",
       "topic": "economy",
-      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
-      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.62 万亿美元",
+      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
-      "publishedAt": "2024-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
       "id": "847cf2d070d87f58",
