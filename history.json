@@ -1,5 +1,6 @@
 {
   "seen": [
+    "6b2544da9de6d8e1",
     "5c9930f4f6fe5dfa",
     "c8413ff6e0295710",
     "1e530ca64e4fa5d3",
@@ -139,6 +140,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-19",
+      "id": "6b2544da9de6d8e1",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida"
+    },
     {
       "date": "2026-12-18",
       "id": "5c9930f4f6fe5dfa",
