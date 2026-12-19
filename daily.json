@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-18T20:29:32.239Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T19:48:22.925Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "6b2544da9de6d8e1",
-    "topic": "technology",
-    "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
-    "summary": "The study identifies a need to better measure hurricane wind speeds, assess the prevalence of rainwater intrusion, and address the real-world performance of asphalt shingles to further inform the improvement of building codes.",
-    "sourceName": "NIST",
-    "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
-    "publishedAt": "2026-12-18T12:00:00.000Z"
+    "id": "87a77e0a74295b64",
+    "topic": "biology",
+    "title": "Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.",
+    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
+    "sourceName": "NIH · PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43130610/",
+    "publishedAt": ""
   },
   "digest": [
     {
@@ -62,7 +62,6 @@
   "sourcesOnline": [
     "nist",
     "sep",
-    "world-bank",
     "pubmed"
   ]
 }
