@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-19T19:48:22.925Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T20:00:08.355Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "87a77e0a74295b64",
-    "topic": "biology",
-    "title": "Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.",
-    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
-    "sourceName": "NIH · PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43130610/",
-    "publishedAt": ""
+    "id": "5510fa2083aa9597",
+    "topic": "philosophy",
+    "title": "Isaac Polqar",
+    "summary": "[Revised entry by Racheli Haliva on December 20, 2026. Changes to: Bibliography] Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century. Jewish Averroism refers in this context to Jewish philosophers from the thirteenth to the sixteenth…",
+    "sourceName": "Stanford Encyclopedia of Philosophy",
+    "sourceUrl": "https://plato.stanford.edu/entries/polqar/",
+    "publishedAt": "2026-12-20T12:00:50.000Z"
   },
   "digest": [
     {
@@ -41,13 +41,13 @@
       "publishedAt": ""
     },
     {
-      "id": "9ee8c909dea47ffc",
+      "id": "5510fa2083aa9597",
       "topic": "philosophy",
-      "title": "The School of Ibn ʿArabi",
-      "summary": "[New Entry by Fitzroy Morrissey and Ismail Lala on December 18, 2026.] The Andalusian mystical philosopher Muhyi al-Din Ibn 'Arabi (d. 1240) is one of the most influential figures in the post-formative period of Islamic intellectual history (c. thirteenth century CE onwards) (Chittick, \"Ibn 'Arabi\"), his place in the history of Islamic thought having been…",
+      "title": "Isaac Polqar",
+      "summary": "[Revised entry by Racheli Haliva on December 20, 2026. Changes to: Bibliography] Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century. Jewish Averroism refers in this context to Jewish philosophers from the thirteenth to the sixteenth…",
       "sourceName": "Stanford Encyclopedia of Philosophy",
-      "sourceUrl": "https://plato.stanford.edu/entries/ibn-arabi-school/",
-      "publishedAt": "2026-12-19T03:42:29.000Z"
+      "sourceUrl": "https://plato.stanford.edu/entries/polqar/",
+      "publishedAt": "2026-12-20T12:00:50.000Z"
     },
     {
       "id": "80d8fc40e08a7d5b",
