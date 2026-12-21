@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-20T20:00:08.355Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T22:59:25.271Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "5510fa2083aa9597",
+    "id": "da65f683b79bf7b4",
     "topic": "philosophy",
-    "title": "Isaac Polqar",
-    "summary": "[Revised entry by Racheli Haliva on December 20, 2026. Changes to: Bibliography] Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century. Jewish Averroism refers in this context to Jewish philosophers from the thirteenth to the sixteenth…",
+    "title": "18th Century British Aesthetics",
+    "summary": "[Revised entry by James Shelley on December 20, 2026. Changes to: Main text, Bibliography] 18th-century British aesthetics addressed itself to a variety of questions: What is taste? What is beauty? Is there is a standard of taste and of beauty? What is the relation between the beauty of nature and that of artistic representation? What is the relation…",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/polqar/",
-    "publishedAt": "2026-12-20T12:00:50.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/aesthetics-18th-british/",
+    "publishedAt": "2026-12-20T10:33:34.000Z"
   },
   "digest": [
     {
-      "id": "d8a74206914b8fde",
+      "id": "88191d380fdef30f",
       "topic": "economy",
-      "title": "全球人口的最新记录：2025 年 82.16 亿人",
-      "summary": "这是世界银行全球指标（代码 SP.POP.TOTL）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
+      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
-      "publishedAt": "2025-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+      "publishedAt": "2024-12-31T00:00:00.000Z"
     },
     {
       "id": "6b2544da9de6d8e1",
@@ -62,6 +62,7 @@
   "sourcesOnline": [
     "nist",
     "sep",
+    "world-bank",
     "pubmed"
   ]
 }
