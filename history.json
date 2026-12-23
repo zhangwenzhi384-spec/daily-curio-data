@@ -1,5 +1,6 @@
 {
   "seen": [
+    "cfef8003d1321594",
     "ef3cd110836167cf",
     "da65f683b79bf7b4",
     "5510fa2083aa9597",
@@ -144,6 +145,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-24",
+      "id": "cfef8003d1321594",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+    },
     {
       "date": "2026-12-23",
       "id": "ef3cd110836167cf",

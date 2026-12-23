@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-22T21:25:39.802Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T21:17:52.470Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "ef3cd110836167cf",
-    "topic": "philosophy",
-    "title": "Civil Disobedience",
-    "summary": "[Revised entry by Candice Delmas and Kimberley Brownlee on December 22, 2026. Changes to: Main text, Bibliography] From the Boston Tea Party to Mahatma Gandhi's Salt March, and from suffragists' illegally casting their ballots to whites-only lunch counter sit-ins, civil disobedience has often played a crucial role in bending the proverbial arc of the moral…",
-    "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/civil-disobedience/",
-    "publishedAt": "2026-12-23T04:55:54.000Z"
+    "id": "cfef8003d1321594",
+    "topic": "technology",
+    "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+    "summary": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
+    "sourceName": "NIST",
+    "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+    "publishedAt": "2026-12-17T12:00:00.000Z"
   },
   "digest": [
     {
-      "id": "5c9930f4f6fe5dfa",
+      "id": "d8a74206914b8fde",
       "topic": "economy",
-      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.62 万亿美元",
-      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球人口的最新记录：2025 年 82.16 亿人",
+      "summary": "这是世界银行全球指标（代码 SP.POP.TOTL）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
       "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
