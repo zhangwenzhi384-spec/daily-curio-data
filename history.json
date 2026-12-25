@@ -1,5 +1,6 @@
 {
   "seen": [
+    "1f20dff29c6d3624",
     "0ab56048012de0e8",
     "cfef8003d1321594",
     "ef3cd110836167cf",
@@ -146,6 +147,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-26",
+      "id": "1f20dff29c6d3624",
+      "sourceUrl": "https://plato.stanford.edu/entries/love/"
+    },
     {
       "date": "2026-12-25",
       "id": "0ab56048012de0e8",

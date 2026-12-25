@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-24T21:15:50.216Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T21:17:37.719Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "0ab56048012de0e8",
-    "topic": "biology",
-    "title": "Exploring megakaryocyte-derived exosome-related candidate genes in immune thrombocytopenia via integrated bioinformatics analysis.",
-    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
-    "sourceName": "NIH · PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43226244/",
-    "publishedAt": ""
+    "id": "1f20dff29c6d3624",
+    "topic": "philosophy",
+    "title": "Love",
+    "summary": "[Revised entry by Bennett Helm on December 24, 2026. Changes to: Main text, Bibliography] ...",
+    "sourceName": "Stanford Encyclopedia of Philosophy",
+    "sourceUrl": "https://plato.stanford.edu/entries/love/",
+    "publishedAt": "2026-12-25T04:10:19.000Z"
   },
   "digest": [
     {
@@ -62,7 +62,6 @@
   "sourcesOnline": [
     "nist",
     "sep",
-    "world-bank",
     "pubmed"
   ]
 }
