@@ -1,5 +1,6 @@
 {
   "seen": [
+    "96bf467466f48230",
     "1f20dff29c6d3624",
     "0ab56048012de0e8",
     "cfef8003d1321594",
@@ -147,6 +148,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-27",
+      "id": "96bf467466f48230",
+      "sourceUrl": "https://plato.stanford.edu/entries/nietzsche-life-works/"
+    },
     {
       "date": "2026-12-26",
       "id": "1f20dff29c6d3624",
