@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-26T20:05:46.118Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T20:37:56.687Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "96bf467466f48230",
+    "id": "9ee8c909dea47ffc",
     "topic": "philosophy",
-    "title": "Nietzsche’s Life and Works",
-    "summary": "[Revised entry by Robert Wicks on December 23, 2026. Changes to: Main text, Bibliography] Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundations of Christianity and traditional morality. He was interested in the enhancement of individual and cultural health, and believed in life, creativity, power,…",
+    "title": "The School of Ibn ʿArabi",
+    "summary": "[New Entry by Fitzroy Morrissey and Ismail Lala on December 18, 2026.] The Andalusian mystical philosopher Muhyi al-Din Ibn 'Arabi (d. 1240) is one of the most influential figures in the post-formative period of Islamic intellectual history (c. thirteenth century CE onwards) (Chittick, \"Ibn 'Arabi\"), his place in the history of Islamic thought having been…",
     "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/nietzsche-life-works/",
-    "publishedAt": "2026-12-24T05:44:35.000Z"
+    "sourceUrl": "https://plato.stanford.edu/entries/ibn-arabi-school/",
+    "publishedAt": "2026-12-19T03:42:29.000Z"
   },
   "digest": [
     {
-      "id": "88191d380fdef30f",
+      "id": "5c9930f4f6fe5dfa",
       "topic": "economy",
-      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
-      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.62 万亿美元",
+      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
-      "publishedAt": "2024-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
       "id": "6b2544da9de6d8e1",
