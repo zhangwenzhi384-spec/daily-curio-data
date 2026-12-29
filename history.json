@@ -1,5 +1,6 @@
 {
   "seen": [
+    "bdbf8bacb3a11fab",
     "9ee8c909dea47ffc",
     "96bf467466f48230",
     "1f20dff29c6d3624",
@@ -149,6 +150,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-29",
+      "id": "bdbf8bacb3a11fab",
+      "sourceUrl": "https://plato.stanford.edu/entries/moral-sentimentalism/"
+    },
     {
       "date": "2026-12-28",
       "id": "9ee8c909dea47ffc",
