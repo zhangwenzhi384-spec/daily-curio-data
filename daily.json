@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T00:36:45.421Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T22:11:56.408Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "bdbf8bacb3a11fab",
-    "topic": "philosophy",
-    "title": "Moral Sentimentalism",
-    "summary": "[Revised entry by Antti Kauppinen on December 28, 2026. Changes to: Main text, Bibliography] For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality. Some believe moral (and more broadly evaluative) thoughts are fundamentally sentimental, others that evaluative facts are related to our sentimental responses, or…",
-    "sourceName": "Stanford Encyclopedia of Philosophy",
-    "sourceUrl": "https://plato.stanford.edu/entries/moral-sentimentalism/",
-    "publishedAt": "2026-12-29T03:14:02.000Z"
+    "id": "3219496084c287ce",
+    "topic": "biology",
+    "title": "Programmable CRISPR-Cas9 host depletion improves microbial detection in metagenomic wildlife surveillance.",
+    "summary": "来自 NIH PubMed 的最新生命科学文献索引。这里只展示论文题目与官方入口，不把论文标题夸大成已经确定的结论。",
+    "sourceName": "NIH · PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171570/",
+    "publishedAt": ""
   },
   "digest": [
     {
-      "id": "d8a74206914b8fde",
+      "id": "24c419627e29d6e5",
       "topic": "economy",
-      "title": "全球人口的最新记录：2025 年 82.16 亿人",
-      "summary": "这是世界银行全球指标（代码 SP.POP.TOTL）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球互联网使用率的最新记录：2025 年 74.1%",
+      "summary": "这是世界银行全球指标（代码 IT.NET.USER.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
       "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
@@ -41,13 +41,13 @@
       "publishedAt": ""
     },
     {
-      "id": "bdbf8bacb3a11fab",
+      "id": "9fec2c63b201ed6b",
       "topic": "philosophy",
-      "title": "Moral Sentimentalism",
-      "summary": "[Revised entry by Antti Kauppinen on December 28, 2026. Changes to: Main text, Bibliography] For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality. Some believe moral (and more broadly evaluative) thoughts are fundamentally sentimental, others that evaluative facts are related to our sentimental responses, or…",
+      "title": "Cusanus, Nicolaus [Nicolas of Cusa]",
+      "summary": "[Revised entry by Clyde Lee Miller and Francesco Bossoletti on December 29, 2026. Changes to: Main text, Bibliography] Arguably the most important German thinker of fifteenth century, Nicholas of Cusa (1401 - 1464) developed an original theoretical framework that synthesized philosophy, mathematics, physical sciences, and theology. Positioned at a pivotal…",
       "sourceName": "Stanford Encyclopedia of Philosophy",
-      "sourceUrl": "https://plato.stanford.edu/entries/moral-sentimentalism/",
-      "publishedAt": "2026-12-29T03:14:02.000Z"
+      "sourceUrl": "https://plato.stanford.edu/entries/cusanus/",
+      "publishedAt": "2026-12-30T02:02:53.000Z"
     },
     {
       "id": "80d8fc40e08a7d5b",
