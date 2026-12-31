@@ -1,5 +1,6 @@
 {
   "seen": [
+    "9fec2c63b201ed6b",
     "3219496084c287ce",
     "bdbf8bacb3a11fab",
     "9ee8c909dea47ffc",
@@ -151,6 +152,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2026-12-31",
+      "id": "9fec2c63b201ed6b",
+      "sourceUrl": "https://plato.stanford.edu/entries/cusanus/"
+    },
     {
       "date": "2026-12-30",
       "id": "3219496084c287ce",
