@@ -1,5 +1,6 @@
 {
   "seen": [
+    "2e9ed2505698ed91",
     "9fec2c63b201ed6b",
     "3219496084c287ce",
     "bdbf8bacb3a11fab",
@@ -152,6 +153,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2027-01-01",
+      "id": "2e9ed2505698ed91",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+    },
     {
       "date": "2026-12-31",
       "id": "9fec2c63b201ed6b",
