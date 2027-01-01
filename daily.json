@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "date": "2027-01-01",
-  "generatedAt": "2026-12-31T21:51:04.445Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T22:13:27.812Z",
   "mode": "official-sources-no-paid-api-no-ai",
   "spotlight": {
-    "id": "2e9ed2505698ed91",
-    "topic": "technology",
-    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-    "summary": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed",
-    "sourceName": "NIST",
-    "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
-    "publishedAt": "2026-12-30T12:00:00.000Z"
+    "id": "80a19190428d1acd",
+    "topic": "philosophy",
+    "title": "Ancient Skepticism",
+    "summary": "[Revised entry by Katja Vogt on December 28, 2026. Changes to: Main text, Bibliography] The Greek word skepsis means investigation. Literally, a \"skeptic\" is an inquirer. Not all ancient philosophers whom in retrospect we call \"skeptics\" refer to themselves as such. Nevertheless, they all embrace ways of life that are devoted to inquiry. Ancient skepticism…",
+    "sourceName": "Stanford Encyclopedia of Philosophy",
+    "sourceUrl": "https://plato.stanford.edu/entries/skepticism-ancient/",
+    "publishedAt": "2026-12-29T03:00:54.000Z"
   },
   "digest": [
     {
-      "id": "88191d380fdef30f",
+      "id": "5c9930f4f6fe5dfa",
       "topic": "economy",
-      "title": "全球通电人口比例的最新记录：2024 年 91.9%",
-      "summary": "这是世界银行全球指标（代码 EG.ELC.ACCS.ZS）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
+      "title": "全球 GDP（现价美元）的最新记录：2025 年 118.62 万亿美元",
+      "summary": "这是世界银行全球指标（代码 NY.GDP.MKTP.CD）目前返回的最近一个非空年度值。指标会随各国补报与统计修订而更新，点击原始数据页可核验定义与时间序列。",
       "sourceName": "World Bank Open Data",
-      "sourceUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
-      "publishedAt": "2024-12-31T00:00:00.000Z"
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "publishedAt": "2025-12-31T00:00:00.000Z"
     },
     {
       "id": "2e9ed2505698ed91",

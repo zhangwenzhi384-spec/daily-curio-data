@@ -1,5 +1,6 @@
 {
   "seen": [
+    "80a19190428d1acd",
     "2e9ed2505698ed91",
     "9fec2c63b201ed6b",
     "3219496084c287ce",
@@ -153,6 +154,11 @@
     "d98507a48f3b8415"
   ],
   "days": [
+    {
+      "date": "2027-01-02",
+      "id": "80a19190428d1acd",
+      "sourceUrl": "https://plato.stanford.edu/entries/skepticism-ancient/"
+    },
     {
       "date": "2027-01-01",
       "id": "2e9ed2505698ed91",
